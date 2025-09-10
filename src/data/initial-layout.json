@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cat-1",
+    "name": "CSPM Executive Dashboard",
+    "widgets": [
+      { "id": "cspm-1", "title": "Cloud Accounts" },
+      { "id": "cspm-2", "title": "Cloud Account Risk Assessment" }
+    ]
+  },
+  {
+    "id": "cat-2",
+    "name": "CWPP Dashboard",
+    "widgets": []
+  },
+  {
+    "id": "cat-3",
+    "name": "Registry Scan",
+    "widgets": [
+      { "id": "reg-1", "title": "Image Risk Assessment" },
+      { "id": "reg-2", "title": "Image Security Issues" }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "categoryName": "CSPM Executive Dashboard",
+    "widgets": [
+      { "id": "cspm-1", "title": "Cloud Accounts" },
+      { "id": "cspm-2", "title": "Cloud Account Risk Assessment" },
+      { "id": "cspm-3", "title": "Security Posture" },
+      { "id": "cspm-4", "title": "Compliance Status" }
+    ]
+  },
+  {
+    "categoryName": "CWPP Dashboard",
+    "widgets": [
+      { "id": "cwpp-1", "title": "Top 5 Namespace Specific Alerts" },
+      { "id": "cwpp-2", "title": "Workload Alerts" },
+      { "id": "cwpp-3", "title": "Host Vulnerabilities" }
+    ]
+  },
+  {
+    "categoryName": "Registry Scan",
+    "widgets": [
+      { "id": "reg-1", "title": "Image Risk Assessment" },
+      { "id": "reg-2", "title": "Image Security Issues" }
+    ]
+  }
+]
